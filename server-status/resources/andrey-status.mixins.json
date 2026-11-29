@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"andrey.status.mixin","compatibilityLevel":"JAVA_21","mixins":["StatusAccessor","StatusMixin"],"injectors":{"defaultRequire":1}}

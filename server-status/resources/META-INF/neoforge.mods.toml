@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="andrey_status"
+version="1.0.0"
+displayName="Andrey Server Status"
+description='''Player list and overworld border in the standard server status response. Server only; no extra ports.'''
+[[mixins]]
+config="andrey-status.mixins.json"
+[[dependencies.andrey_status]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.244,21.1.245)"
+ordering="NONE"
+side="SERVER"
+[[dependencies.andrey_status]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="SERVER"
